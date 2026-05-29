@@ -1,3 +1,3 @@
-# goit-js-hw-02
+# goit-js-hw-03
 
-It's my second js hw !
+It's my thirdth js hw !
